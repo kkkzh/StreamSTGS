@@ -1,0 +1,50 @@
+experiments:
+  - name: "jxl_quant_sh"
+    attributes:
+      - name: "_xyz"
+        method: "jpeg-xl"
+        normalize: true
+        min: 0
+        max: 0
+        params:
+          level: 101
+      - name: "_features_dc"
+        method: "jpeg-xl"
+        normalize: true
+        min: 0
+        max: 4
+        params:
+          level: 100
+      - name: "_point_feat"
+        method: "png"
+        normalize: true
+        min: -1.0
+        max: 1.0
+        params:
+          dtype: "uint16"
+      - name: "_scaling"
+        method: "jpeg-xl"
+        normalize: false
+        min: -8
+        max: 4
+        contract: false
+        quantize: 6
+        params:
+          level: 101
+      - name: "_rotation"
+        method: "jpeg-xl"
+        normalize: true
+        min: -1
+        max: 2
+        quantize: 7
+        params:
+          level: 101
+      - name: "_opacity"
+        method: "jpeg-xl"
+        normalize: true
+        min: -4
+        max: 4
+        contract: false
+        quantize: 6
+        params:
+          level: 101
